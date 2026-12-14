@@ -1,0 +1,9 @@
+{
+  "hostname": "Office_PC",
+  "iso_timestamp": "2026-12-14T18:39:27Z",
+  "working_directory": "/c/Users/misha/claude-projects/Personal/Super eisy",
+  "current_branch": "master",
+  "git_remote_url": "https://github.com/mishanovini/eisy-admin.git",
+  "uncommitted_changes": true,
+  "worktrees": [{"path":"C:/Users/misha/claude-projects/Personal/Super eisy","branch":"master"},{"path":"C:/Users/misha/Documents/Codex/2026-10-13/task/super-eisy-repair","branch":"codex/goodnight-scene-repair"},{"path":"C:/Users/misha/Documents/Codex/2026-10-14/task-3/super-eisy-response","branch":"codex/intent-focused-chat"}]
+}
